@@ -11,7 +11,7 @@
  * BUSINESS" button reads this value. While it isn't a real http(s) URL the
  * site opens the placeholder PRIVATE DEMO modal instead.
  */
-export const CAL_URL: string = "ADD_CAL_LINK_HERE";
+export const CAL_URL: string = "https://cal.com/damil-mirza-zeo5cb/30min";
 export const isCalConfigured = /^https?:\/\//i.test(CAL_URL);
 
 /**
