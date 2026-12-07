@@ -2,19 +2,34 @@
 
 /* ---------------- Engagement ---------------- */
 export const ENGAGEMENT = {
-  title: "ALANTO MARKET AUTHORITY",
-  sub: "We set up your Digital Twin and keep your expertise showing up online, so sellers find you and trust you before the first call.",
-  implementation: { label: "SET-UP", price: "$7,500", note: "One-time" },
-  operations: { label: "ONGOING WORK", price: "$3,500", per: "/ MONTH", note: "Managed for you" },
-  includes: [
-    "Interview to capture your experience and voice",
-    "Your Digital Twin, set up and ready",
-    "Videos, articles and answers for sellers",
-    "Your own website and search presence",
-    "New content as new seller questions come in",
-    "A monthly report on what is working",
+  title: "BUILT FOR SIX-FIGURE DEALMAKERS.",
+  sub: "Alanto is a private, done-for-you engagement. Scope and investment are set after we understand your market — not from a public price list.",
+  stakes: [
+    {
+      label: "THE REAL STAKES",
+      value: "ONE DEAL",
+      note: "A single qualified seller conversation can outweigh a year of generic marketing.",
+    },
+    {
+      label: "THE STANDARD",
+      value: "SIX FIGURES",
+      note: "Your work already moves at that level. Your digital presence should match it.",
+    },
+    {
+      label: "THE MODEL",
+      value: "CUSTOM",
+      note: "Every engagement is scoped to the professional. No packages. No public rates.",
+    },
   ],
-  fine: "Engagements are subject to qualification and scope.",
+  includes: [
+    "Private interview to capture your experience and voice",
+    "Your Digital Twin, built and managed for you",
+    "Videos, articles and answers sellers actually search for",
+    "Authority presence across your site, search and LinkedIn",
+    "Ongoing content as new seller questions appear",
+    "A clear view of what is working, month by month",
+  ],
+  fine: "Engagements are by conversation only, and subject to qualification and scope.",
 };
 
 /* ---------------- Insights ---------------- */

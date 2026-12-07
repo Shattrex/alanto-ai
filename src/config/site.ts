@@ -52,7 +52,7 @@ export const NAV_LINKS = [
   { label: "The Problem", id: SECTION.authorityGap },
   { label: "How It Works", id: SECTION.how },
   { label: "Example", id: SECTION.example },
-  { label: "Pricing", id: SECTION.pricing },
+  { label: "Engagement", id: SECTION.pricing },
   { label: "FAQ", id: SECTION.faq },
 ] as const;
 
