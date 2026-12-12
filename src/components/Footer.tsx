@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { BRAND } from "../config/brand";
-import { CTA, FOOTER_LINKS, SECTION } from "../config/site";
+import { BLOG_NAV, CONTACT_EMAIL, CTA, FOOTER_LINKS, SECTION } from "../config/site";
 import { useBooking } from "../hooks/useBooking";
 import { scrollToId } from "../lib/utils";
 import AlantoLogo from "./AlantoLogo";
@@ -19,6 +19,12 @@ export default function Footer() {
           <div>
             <AlantoLogo variant="horizontal" height={22} />
             <p className="label-xs mt-5">{BRAND.descriptor}</p>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="mt-6 inline-block text-[14px] text-fg transition-colors hover:text-ice"
+            >
+              {CONTACT_EMAIL}
+            </a>
           </div>
 
           <nav aria-label="Footer">
@@ -31,6 +37,11 @@ export default function Footer() {
                   </button>
                 </li>
               ))}
+              <li>
+                <button className={linkCls} onClick={() => scrollToId(BLOG_NAV.id)}>
+                  {BLOG_NAV.label}
+                </button>
+              </li>
             </ul>
           </nav>
 
@@ -44,6 +55,11 @@ export default function Footer() {
                   </button>
                 </li>
               ))}
+              <li>
+                <a className={linkCls} href={`mailto:${CONTACT_EMAIL}`}>
+                  Contact
+                </a>
+              </li>
               <li>
                 <button className="text-left text-[13px] text-fg transition-colors hover:text-ice" onClick={openBooking}>
                   {CTA.bookDemo.charAt(0) + CTA.bookDemo.slice(1).toLowerCase()}

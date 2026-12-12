@@ -14,6 +14,9 @@
 export const CAL_URL: string = "https://cal.com/damil-mirza-zeo5cb/30min";
 export const isCalConfigured = /^https?:\/\//i.test(CAL_URL);
 
+/** Main public contact */
+export const CONTACT_EMAIL = "damil@alantoaienterprises.com";
+
 /**
  * Primary commercial. Change it once, here.
  * Accepts: Google Drive /preview, YouTube/Vimeo embed URLs, Bunny / Cloudflare
@@ -46,6 +49,7 @@ export const SECTION = {
   how: "how-it-works",
   example: "example",
   pricing: "pricing",
+  blog: "blog",
 } as const;
 
 export const NAV_LINKS = [
@@ -55,6 +59,9 @@ export const NAV_LINKS = [
   { label: "Engagement", id: SECTION.pricing },
   { label: "FAQ", id: SECTION.faq },
 ] as const;
+
+/** Separate from the main product nav — opens the Blog shelf. */
+export const BLOG_NAV = { label: "Blog", id: SECTION.blog } as const;
 
 export const FOOTER_LINKS = {
   product: NAV_LINKS,

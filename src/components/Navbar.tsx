@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { CTA, NAV_LINKS, SECTION } from "../config/site";
+import { BLOG_NAV, CTA, NAV_LINKS, SECTION } from "../config/site";
 import { cn, scrollToId } from "../lib/utils";
 import AlantoLogo from "./AlantoLogo";
 import BookButton from "./ui/BookButton";
@@ -18,7 +18,9 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    const els = NAV_LINKS.map((l) => document.getElementById(l.id)).filter(Boolean) as HTMLElement[];
+    const els = [...NAV_LINKS, BLOG_NAV]
+      .map((l) => document.getElementById(l.id))
+      .filter(Boolean) as HTMLElement[];
     const io = new IntersectionObserver(
       (entries) =>
         entries.forEach((e) =>
@@ -76,6 +78,17 @@ export default function Navbar() {
                 )}
               </button>
             ))}
+            <button
+              onClick={() => go(BLOG_NAV.id)}
+              className={cn(
+                "relative border border-line px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.16em] transition-colors",
+                active === BLOG_NAV.id
+                  ? "border-ice/40 text-fg"
+                  : "text-mute hover:border-line-strong hover:text-fg"
+              )}
+            >
+              {BLOG_NAV.label}
+            </button>
           </nav>
 
           <div className="flex items-center gap-3">
@@ -108,7 +121,7 @@ export default function Navbar() {
             <div className="grid-bg-sm pointer-events-none absolute inset-0 opacity-60" />
             <nav className="shell relative flex h-full flex-col justify-between pb-10 pt-8" aria-label="Mobile">
               <ul>
-                {NAV_LINKS.map((l, i) => (
+                {[...NAV_LINKS, BLOG_NAV].map((l, i) => (
                   <motion.li
                     key={l.id}
                     initial={{ opacity: 0, y: 12 }}
